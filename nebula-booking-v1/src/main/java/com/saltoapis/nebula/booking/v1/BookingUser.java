@@ -7,6 +7,8 @@ package com.saltoapis.nebula.booking.v1;
 
 /**
  * <pre>
+ * The booking user object
+ *
  * The BookingUser resource represents a user associated with a booking.
  * </pre>
  *
@@ -319,6 +321,8 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
+   * The booking user object
+   *
    * The BookingUser resource represents a user associated with a booking.
    * </pre>
    *

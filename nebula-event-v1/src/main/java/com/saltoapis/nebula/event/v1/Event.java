@@ -296,6 +296,11 @@ private static final long serialVersionUID = 0L;
    * - data.user: Filters events by user. For example:
    * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
    *
+   * - data.actor: Filters events by actor, which can be either a user or a
+   * service account. For example:
+   * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+   * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
+   *
    * These can be used in the filter field of ListEventsRequest.
    * </pre>
    *
@@ -317,6 +322,11 @@ private static final long serialVersionUID = 0L;
    * - data.user: Filters events by user. For example:
    * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
    *
+   * - data.actor: Filters events by actor, which can be either a user or a
+   * service account. For example:
+   * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+   * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
+   *
    * These can be used in the filter field of ListEventsRequest.
    * </pre>
    *
@@ -337,6 +347,11 @@ private static final long serialVersionUID = 0L;
    *
    * - data.user: Filters events by user. For example:
    * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
+   *
+   * - data.actor: Filters events by actor, which can be either a user or a
+   * service account. For example:
+   * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+   * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
    *
    * These can be used in the filter field of ListEventsRequest.
    * </pre>
@@ -1461,6 +1476,11 @@ private static final long serialVersionUID = 0L;
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
      *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
+     *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
      *
@@ -1480,6 +1500,11 @@ private static final long serialVersionUID = 0L;
      *
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
+     *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
      *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
@@ -1504,6 +1529,11 @@ private static final long serialVersionUID = 0L;
      *
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
+     *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
      *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
@@ -1534,6 +1564,11 @@ private static final long serialVersionUID = 0L;
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
      *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
+     *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
      *
@@ -1560,6 +1595,11 @@ private static final long serialVersionUID = 0L;
      *
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
+     *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
      *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
@@ -1595,6 +1635,11 @@ private static final long serialVersionUID = 0L;
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
      *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
+     *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
      *
@@ -1621,6 +1666,11 @@ private static final long serialVersionUID = 0L;
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
      *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
+     *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
      *
@@ -1641,6 +1691,11 @@ private static final long serialVersionUID = 0L;
      *
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
+     *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
      *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
@@ -1665,6 +1720,11 @@ private static final long serialVersionUID = 0L;
      *
      * - data.user: Filters events by user. For example:
      * "data.user == 'installations/surelock-homes-hq/users/john-doe'"
+     *
+     * - data.actor: Filters events by actor, which can be either a user or a
+     * service account. For example:
+     * "data.actor == 'installations/surelock-homes-hq/users/john-doe'"
+     * "data.actor == 'installations/surelock-homes-hq/service-accounts/surelock-holmes-hq-sa'"
      *
      * These can be used in the filter field of ListEventsRequest.
      * </pre>
