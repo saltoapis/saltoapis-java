@@ -167,7 +167,9 @@ private static final long serialVersionUID = 0L;
   private volatile java.lang.Object filter_ = "";
   /**
    * <pre>
-   * A filter that chooses which users to return.
+   * A filter that chooses which users to return. For example:
+   * `activate_time &gt; timestamp("2026-08-10T12:30:00Z")` selects users whose
+   * activation time is after the specified RFC 3339 timestamp.
    * </pre>
    *
    * <code>string filter = 4;</code>
@@ -188,7 +190,9 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * A filter that chooses which users to return.
+   * A filter that chooses which users to return. For example:
+   * `activate_time &gt; timestamp("2026-08-10T12:30:00Z")` selects users whose
+   * activation time is after the specified RFC 3339 timestamp.
    * </pre>
    *
    * <code>string filter = 4;</code>
@@ -885,7 +889,9 @@ private static final long serialVersionUID = 0L;
     private java.lang.Object filter_ = "";
     /**
      * <pre>
-     * A filter that chooses which users to return.
+     * A filter that chooses which users to return. For example:
+     * `activate_time &gt; timestamp("2026-08-10T12:30:00Z")` selects users whose
+     * activation time is after the specified RFC 3339 timestamp.
      * </pre>
      *
      * <code>string filter = 4;</code>
@@ -905,7 +911,9 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * A filter that chooses which users to return.
+     * A filter that chooses which users to return. For example:
+     * `activate_time &gt; timestamp("2026-08-10T12:30:00Z")` selects users whose
+     * activation time is after the specified RFC 3339 timestamp.
      * </pre>
      *
      * <code>string filter = 4;</code>
@@ -926,7 +934,9 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * A filter that chooses which users to return.
+     * A filter that chooses which users to return. For example:
+     * `activate_time &gt; timestamp("2026-08-10T12:30:00Z")` selects users whose
+     * activation time is after the specified RFC 3339 timestamp.
      * </pre>
      *
      * <code>string filter = 4;</code>
@@ -943,7 +953,9 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * A filter that chooses which users to return.
+     * A filter that chooses which users to return. For example:
+     * `activate_time &gt; timestamp("2026-08-10T12:30:00Z")` selects users whose
+     * activation time is after the specified RFC 3339 timestamp.
      * </pre>
      *
      * <code>string filter = 4;</code>
@@ -957,7 +969,9 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * A filter that chooses which users to return.
+     * A filter that chooses which users to return. For example:
+     * `activate_time &gt; timestamp("2026-08-10T12:30:00Z")` selects users whose
+     * activation time is after the specified RFC 3339 timestamp.
      * </pre>
      *
      * <code>string filter = 4;</code>

@@ -8,6 +8,7 @@ package com.saltoapis.nebula.booking.v1;
 /**
  * <pre>
  * The booking object
+ *
  * Represents a booking resource that contains the contractual details of a stay,
  * decoupled from the physical state of the booked asset.
  * </pre>
@@ -1456,6 +1457,7 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The booking object
+   *
    * Represents a booking resource that contains the contractual details of a stay,
    * decoupled from the physical state of the booked asset.
    * </pre>
